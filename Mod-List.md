@@ -35,9 +35,15 @@ Reverts the fix from Beta 1.5 that removed the minecart booster glitch. Booster 
 
 ## Bypass Block Activation
 
-Sneaking while right clicking a block won't activate the block or bring up the GUI, like in newer versions of Minecraft.
+Backports "The player can now place blocks, such as redstone dust or levers, on interactable blocks while sneaking." from Release 1.4.6.
+
+Sneaking while right clicking a block will allow you to place things on it without bringing up the GUI, like in newer versions of Minecraft.
 
 *TODO add server version*
+
+**Screenshots**
+
+![BBA](http://i.imgur.com/JpqjSBj.png)
 
 ## Custom Sound Fix
 
@@ -63,11 +69,13 @@ Fixes mobs trying (and failing) to jump over fences. This was commonly seen with
 
 ## Fire Spread
 
-Reverts "Severely nerfed fire so it spread slower" from Beta 1.6.
+Reverts "Severely nerfed fire so it spread slower, and doesn't spread infinitely" from Beta 1.6.
 
-Changes fire spread tickrate from 40 to 10, making fire spread much faster, like in older versions of Minecraft.
+Makes fire spread faster and infinitely, like in old versions of Minecraft.
 
-*TODO make fire spread infinitely*
+**Screenshots**
+
+![Fire Spread](http://i.imgur.com/ccpr69z.png)
 
 ## Food Stacks
 
