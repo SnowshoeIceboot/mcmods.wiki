@@ -7,9 +7,9 @@ The last and most stable version of Minecraft before the Adventure Update. No hu
 Mod | Client (SSP) | Server (SMP) | Both Required*
 --- | --- | --- | ---
 [Booster](#booster) | Yes | Yes | No
-[Bypass Block Activation](#bypass-block-activation) | Yes | No | N/A
+[Bypass Block Activation](#bypass-block-activation) | Yes | No | Yes
 [Custom Sound Fix](#custom-sound-fix) | Yes | N/A | N/A
-[Debug Chest](#debug-chest) | Yes | No | N/A
+[Debug Chest](#debug-chest) | Yes | No | No
 [Fence Jump Fix](#fence-jump-fix) | Yes | Yes | No
 [Fire Spread](#fire-spread) | Yes | Yes | No
 [Food Stacks](#food-stacks) | Yes | Yes | No
@@ -87,7 +87,7 @@ Name authentication (`online-mode=true`) no longer works in older versions of Mi
 
 Without the mod, trying to connect to an online mode server would disconnect the client with an error message, even if the client was properly authenticated via the launcher. With the mod, as long as both the client and server are patched, online mode will work.
 
-**Screenshotss**
+**Screenshots**
 
 ![Login Fix 1](http://i.imgur.com/gWAjt5N.png)  
 Without the mod, trying to connect to an online-mode server won't work, even if you have a valid sessionId.
