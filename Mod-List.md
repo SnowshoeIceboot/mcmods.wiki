@@ -22,6 +22,7 @@ Mod | Client (SSP) | Server (SMP) | Both Required*
 [Spring Propagation Fix](#spring-propagation-fix) | Yes | Yes | No
 [Tool Fix](#tool-fix) | Yes | No | Yes
 [Water Lift](#water-lift) | Yes | Yes | No
+[Winter Mode](#winter-mode) | Yes | Yes | No
 
 *Mod needs to be installed on both the client and server to work in SMP.
 
@@ -194,8 +195,20 @@ Pickaxes are now effective on the following:
 
 Reverts "Fixed submerged boats rising very very fast" from Beta 1.6.
 
-Brings back an old glitch where boats can climb waterfalls. Useful in certain constructions.
+Brings back an old glitch where boats can climb waterfalls. Useful in certain contraptions.
 
 **Screenshots**
 
 ![Water Lift](http://i.imgur.com/qAlALST.png)
+
+## Winter Mode
+
+Clamps temperature and humidity values below 50%, causing only Taiga and Tundra biomes to spawn. It is always snowing.
+
+Old worlds will immediately begin to freeze over if they are loaded while this mod is active, so back up your saves.
+
+Biomes are not synced in multiplayer, so there will be visual issues client-side unless both the client and server have this mod installed. It is not required however.
+
+**Screenshots**
+
+![Winter Mode](http://i.imgur.com/maD7vux.png)
